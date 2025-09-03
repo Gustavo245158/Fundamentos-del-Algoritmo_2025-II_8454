@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\proyecto s3\\Fundamentos del algoritmo_8454\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCDC676-AA4D-4DEC-850E-517936DC34C0}|Semana1_PYTHON\\Semana1_PYTHON.pyproj|C:\\Users\\UPN\\Desktop\\proyecto s3\\Fundamentos del algoritmo_8454\\Semana1_PYTHON\\Semana1_PYTHON.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4FCDC676-AA4D-4DEC-850E-517936DC34C0}|Semana1_PYTHON\\Semana1_PYTHON.pyproj|solutionrelative:Semana1_PYTHON\\Semana1_PYTHON.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81B98C4A-22E1-401A-A5B2-130C5F4B046F}|Semana1_C#\\Semana1_C#.csproj|c:\\users\\upn\\desktop\\proyecto s3\\fundamentos del algoritmo_8454\\semana1_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81B98C4A-22E1-401A-A5B2-130C5F4B046F}|Semana1_C#\\Semana1_C#.csproj|solutionrelative:semana1_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Semana1_PYTHON.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\proyecto s3\\Fundamentos del algoritmo_8454\\Semana1_PYTHON\\Semana1_PYTHON.py",
+              "RelativeDocumentMoniker": "Semana1_PYTHON\\Semana1_PYTHON.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\proyecto s3\\Fundamentos del algoritmo_8454\\Semana1_PYTHON\\Semana1_PYTHON.py",
+              "RelativeToolTip": "Semana1_PYTHON\\Semana1_PYTHON.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-03T17:35:41.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\proyecto s3\\Fundamentos del algoritmo_8454\\Semana1_C#\\Program.cs",
+              "RelativeDocumentMoniker": "Semana1_C#\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\proyecto s3\\Fundamentos del algoritmo_8454\\Semana1_C#\\Program.cs",
+              "RelativeToolTip": "Semana1_C#\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:03:33.454Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
